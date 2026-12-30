@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en"><head>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-ZJWC6DHDZ5');</script>
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="author" content="Janmesh Kumar"><meta name="color-scheme" content="light" />
+<link rel="icon" href="/favicon.png" />
+<title>Firewood &amp; Wood Stove Calculators — Cords, BTU per Cord, Cost (Free)</title>
+<meta name="description" content="Free firewood calculators: cost per million BTU delivered, cords needed per winter, cord and face cord volume checker, species value comparison, wood vs gas break-even price, pellet cost and bags." />
+<link rel="canonical" href="https://activemuse5.github.io/firewood-wood-stove-calculators/" />
+<meta property="og:type" content="website" /><meta property="og:title" content="Firewood &amp; Wood Stove Calculators — Cords, BTU per Cord, Cost (Free)" />
+<meta property="og:description" content="A cord is a volume, not a heat value. Price species by the million BTU, measure the stack before paying, and find the cord price that actually beats gas - free, no sign-up." />
+<meta property="og:url" content="https://activemuse5.github.io/firewood-wood-stove-calculators/" /><meta name="twitter:card" content="summary" />
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "name": "Firewood & Wood Stove Calculators",
+   "url": "https://activemuse5.github.io/firewood-wood-stove-calculators/",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "description": "Free firewood and wood stove calculators: cost per million BTU delivered, cords needed per winter, cord and face cord volume checker, species value comparison, wood vs gas break-even cord price, pellet cost and bags per season."
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How much heat is in a cord of firewood?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It depends on the species, because a cord is a volume - 128 cubic feet stacked, air gaps included - not a weight. Air-dried at about 20% moisture, Penn State Extension's table puts a cord of red oak at 24 million BTU, white oak at 25.7, hickory at 28.0, red maple at 18.7, and the Nebraska/Utah State table puts eastern white pine at 15.6. The US EIA uses 20 million BTU per cord as a mixed-species planning average. What reaches your rooms is that figure times your stove's overall efficiency: red oak in a 70% stove delivers about 16.8 million BTU per cord."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is a face cord, and how much wood is in it?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A face cord (also called a rick) is a stack 8 feet long and 4 feet high but only one log-length deep - usually 16 inches. That is 42.7 cubic feet, exactly one third of a full 128-cubic-foot cord. Penn State Extension notes face cords can run 12 to 32 inches deep, holding a quarter to a half of a cord, which is why the honest question when buying is always the stack dimensions. Tool 3 converts any stack to cords and to a fair price against a full-cord quote: at $300 a cord, a 16-inch face cord is worth $100."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many cords do I need for a winter?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Divide the heat your house actually needs over the season, in million BTU delivered, by what one cord delivers in your stove. A house needing 60 million BTU of delivered heat, burning red oak (24 million BTU per cord) in a 70% stove, needs 60 / (24 x 0.70) = 3.57 cords - call it 3.6, or about 10.7 face cords. If you know last year's gas use instead, each therm burned in a 90% furnace delivered 0.09 million BTU, so 670 therms is roughly that same 60 million BTU season. Tool 2 runs the arithmetic and prices it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is firewood cheaper than natural gas?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Only below a break-even cord price, and with cheap pipeline gas the bar is low. Gas at $1.40 a therm through a 90% furnace delivers heat at $15.56 per million BTU. Red oak in a 70% stove matches that only if the cord costs $261 or less; at $300 a cord the wood heat costs $17.86 per million BTU, so gas wins on fuel alone. Against propane at $2.80 a gallon (about $34 per million BTU delivered) or electric resistance heat, the same $300 cord wins easily. Tool 5 finds your break-even price."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which firewood species is the best value?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The one with the lowest price per million BTU, not the lowest price per cord. Red oak at $300 a cord and 24 million BTU costs $12.50 per million BTU; white pine at $200 a cord and 15.6 million BTU costs $12.82 - the cheaper-looking load is the more expensive heat, and you also handle 1.54 pine cords for every oak cord's heat. Dense hardwoods (hickory 28.0, white oak 25.7, sugar maple 24.0 million BTU per cord in the Penn State table) usually win unless softwood is priced far below them. Tool 4 compares any two loads."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What stove efficiency should I use in these calculators?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Use overall efficiency - the share of the wood's heat delivered to the room - not the combustion efficiency in brochures, which the US EPA warns can read 10 to 20 points higher. Penn State Extension's planning table uses 60% for firewood; modern EPA-certified stoves report overall efficiencies mostly in the 65-80% range in EPA's database, while an open fireplace manages only 10-20%. These tools default to 70%. If your stove's EPA listing shows an overall figure, use that instead."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How dry does firewood need to be?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "About 20% moisture or less, which is the basis of every species figure on this page. The EPA's guidance is to burn wood under 20% on a moisture meter, split to 6 inches or smaller and seasoned at least 6 months for softwood and 12 for hardwood. Fresh-cut red oak can start at 60-80% moisture (Penn State Extension); that water is boiled off with heat you paid for, and wet wood also makes the smoke and creosote that foul chimneys. Green wood is not a bargain at any cord price until it has dried."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are wood pellets cheaper than cordwood?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Usually not per unit of heat, but they are far less work. Pellets at about 8,200 BTU per pound (Penn State Extension's planning figure; PFI Premium guarantees at least 7,800) hold 16.4 million BTU per ton, and an 80% pellet stove delivers about 13.1 of it. At $300 a ton that is $22.87 per million BTU delivered, against $17.86 for a $300 cord of red oak in a 70% stove. A 60 million BTU season takes about 4.57 tons - roughly 229 forty-pound bags. Tool 6 prices your ton and bag count."
+     }
+    }
+   ]
+  }
+ ]
+}</script>
+<style>
+  :root{
+    --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#475569; --line:#e2e8f0;
+    --accent:#c2410c; --accent-dark:#9a3412;
+    --tint:#fff7ed; --tint-line:#fed7aa; --stat:#ffffff;
+    --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:auto}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    line-height:1.55;font-size:16px;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+  button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+  a{color:var(--accent)}
+  .skip-link{position:absolute;left:8px;top:-64px;z-index:100;background:var(--accent-dark);color:#fff;font-weight:700;padding:10px 16px;border-radius:0 0 10px 10px;text-decoration:none}
+  .skip-link:focus{top:0;outline:3px solid var(--ink);outline-offset:2px}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+  nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+  .brand{font-weight:800;font-size:1.05rem;color:var(--ink);text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:8px}
+  .brand svg{flex:none}
+  nav a.nl{color:var(--muted);text-decoration:none;font-size:.92rem;font-weight:600;padding:8px 10px;border-radius:8px}
+  nav a.nl:hover{color:var(--accent);background:var(--tint)}
+  header.hero{padding:14px 0 8px}
+  nav.crumbs{position:static;background:none;border:0;padding:18px 0 0;font-size:.88rem;color:var(--muted)}
+  nav.crumbs ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
+  nav.crumbs li{display:flex;gap:6px;align-items:center}
+  nav.crumbs li+li::before{content:"\203A";color:var(--muted)}
+  nav.crumbs a{color:var(--accent-dark);font-weight:600}
+  header.hero h1{font-size:2rem;line-height:1.15;margin:0 0 10px;letter-spacing:-.02em}
+  header.hero p{color:var(--muted);max-width:72ch;margin:0 0 12px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+  .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:.85rem;font-weight:600;color:var(--muted)}
+  .chip b{color:var(--accent-dark)}
+  .start{margin:14px 0 0;font-size:1rem}
+  .start a{font-weight:700}
+  section{padding:26px 0 6px;scroll-margin-top:84px}
+  #top{scroll-margin-top:84px}
+  h2.sec{font-size:1.45rem;margin:0 0 6px;letter-spacing:-.01em}
+  p.secsub{color:var(--muted);margin:0 0 18px;max-width:75ch}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .grid>*{min-width:0}
+  .tool{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:0 1px 2px rgba(15,23,42,.04);scroll-margin-top:84px}
+  .tool.wide{grid-column:1 / -1}
+  .tool-head{display:flex;gap:12px;align-items:flex-start;margin-bottom:14px}
+  .icon{flex:none;width:44px;height:44px;border-radius:10px;background:var(--tint);border:1px solid var(--tint-line);display:flex;align-items:center;justify-content:center}
+  .tool-head h3{margin:0;font-size:1.12rem;line-height:1.25}
+  .tool-head p{margin:2px 0 0;color:var(--muted);font-size:.9rem}
+  .fields{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px}
+  .fields.three{grid-template-columns:1fr 1fr 1fr}
+  .field label{display:block;font-size:.82rem;font-weight:700;color:var(--muted);margin-bottom:4px}
+  .field input,.field select{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:9px;font-size:1rem;background:#fff;color:var(--ink)}
+  .field input:focus,.field select:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+  .field.full{grid-column:1 / -1}
+  .loads{margin-bottom:14px}
+  .loadrow{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:8px;align-items:end;margin-bottom:8px}
+  .loadrow .field{min-width:0}
+  .loadrow .field input{min-width:0;padding:9px 6px}
+  .loadrow .field label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .loadrow .lname{font-weight:700;font-size:.95rem;padding-bottom:10px}
+  .loadhead{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:8px;font-size:.78rem;font-weight:700;color:var(--muted);margin-bottom:4px}
+  .result{margin-top:16px;background:var(--tint);border:1px solid var(--tint-line);border-radius:12px;padding:16px}
+  .result .big-label{font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--accent)}
+  .result .big{font-size:2.1rem;font-weight:800;line-height:1.1;color:var(--accent-dark);margin:2px 0 12px}
+  .result .big small{font-size:1rem;font-weight:700;color:var(--muted)}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .stats.four{grid-template-columns:repeat(4,1fr)}
+  .stat{background:var(--stat);border:1px solid var(--tint-line);border-radius:9px;padding:8px 10px}
+  .stat .v{font-size:1.08rem;font-weight:800}
+  .stat .k{font-size:.76rem;color:var(--muted);font-weight:600}
+  .formula{margin:12px 0 0;font-size:.85rem;color:var(--muted)}
+  .formula code{background:#fff;border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:.82rem;color:var(--ink)}
+  .guide{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin-bottom:16px}
+  .guide h3{margin:0 0 8px;font-size:1.2rem}
+  .guide p{color:var(--muted);margin:0 0 10px}
+  .guide p:last-child{margin-bottom:0}
+  .worked{background:var(--tint);border:1px solid var(--tint-line);border-radius:10px;padding:12px 14px;color:var(--ink);font-size:.95rem}
+  .worked b{color:var(--accent-dark)}
+  .warn{background:#fef2f2;border:1px solid #fecaca;border-radius:10px;padding:12px 14px;color:#7f1d1d;font-size:.95rem}
+  .cta{margin-top:12px}
+  .cta a{font-weight:700}
+  details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
+  details summary{cursor:pointer;font-weight:700;padding:14px 16px;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{content:"+";font-size:1.3rem;color:var(--accent);font-weight:800;flex:none}
+  details[open ] summary::after{content:"–"}
+  details .ans{padding:0 16px 16px;color:var(--muted)}
+  .links{display:flex;flex-wrap:wrap;gap:10px}
+  .links a{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;text-decoration:none;font-weight:600;font-size:.93rem;min-height:2.25rem;display:inline-flex;align-items:center}
+  .links a:hover{border-color:var(--accent);background:var(--tint)}
+  .trust{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .trust .box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .trust h3{margin:0 0 8px;font-size:1.05rem}
+  .trust p{margin:0 0 10px;color:var(--muted);font-size:.93rem}
+  .trust p:last-child{margin-bottom:0}
+  table.ref{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:.93rem}
+  .ref-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  table.ref th,table.ref td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left}
+  table.ref th{background:var(--tint);color:var(--accent-dark)}
+  table.ref tr:last-child td{border-bottom:0}
+  footer{margin-top:34px;border-top:1px solid var(--line);background:#fff;padding:22px 0 30px}
+  footer p{margin:0 0 6px;color:var(--muted);font-size:.9rem}
+  footer p strong{color:var(--ink)}
+  @media (max-width:760px){
+    .grid,.trust{grid-template-columns:1fr}
+    .tool.wide{grid-column:auto}
+    .stats.four{grid-template-columns:1fr 1fr}
+    .fields.three{grid-template-columns:1fr}
+    .tool{padding:16px}
+    table.ref{font-size:.8rem}
+    table.ref th,table.ref td{padding:7px 6px}
+    header.hero h1{font-size:1.6rem}
+    .result .big{font-size:1.8rem}
+    nav a.nl{padding:8px 6px;font-size:.86rem}
+  }
+  @media (forced-colors: active){
+    /* Tint/shadow emphasis is forced away in this mode; replace it with edge weight. */
+    .tool,.guide,details,.trust .box,.chip,.stat,.links a,.icon{border-color:CanvasText}
+    .result,.worked{border:2px solid CanvasText}
+    .warn{border:3px double CanvasText}
+    .field input,.field select{border-color:ButtonBorder}
+    .field input:focus,.field select:focus,.skip-link:focus{outline-color:Highlight}
+    .skip-link{border:2px solid CanvasText}
+    table.ref th{border-bottom:2px solid CanvasText}
+    .am-logo{forced-color-adjust:none}
+  }
+  @media print{
+    nav,.chips,.start,.links{display:none}
+    body{background:#fff;color:#000}
+    .tool,.guide,details,.trust .box{break-inside:avoid;box-shadow:none}
+    .result,.worked{background:#fff}
+    a{color:#000;text-decoration:none}
+  }
+</style><script>var _ld=0;function _load3p(){if(_ld)return;_ld=1;setTimeout(function(){var a=document.createElement('script');a.async=true;a.src='https://www.googletagmanager.com/gtag/js?id=G-ZJWC6DHDZ5';document.head.appendChild(a);var b=document.createElement('script');b.async=true;b.crossOrigin='anonymous';b.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4967536462781212';document.head.appendChild(b);},300);}addEventListener('scroll',_load3p,{passive:true,once:true});addEventListener('touchstart',_load3p,{passive:true,once:true});addEventListener('click',_load3p,{once:true});setTimeout(_load3p,6000);</script></head><body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<nav aria-label="Main"><div class="wrap"><a class="brand" href="#main"><svg class="am-logo" width="30" height="30" viewBox="0 0 48 48" role="img" aria-label="Active Muse logo" style="flex:none;vertical-align:middle;border-radius:7px"><rect width="48" height="48" rx="11" fill="#2563eb"/><rect x="11" y="7" width="26" height="34" rx="5" fill="#ffffff"/><rect x="15" y="11" width="18" height="7" rx="2" fill="#2563eb"/><circle cx="18" cy="24" r="2.4" fill="#1e293b"/><circle cx="24" cy="24" r="2.4" fill="#1e293b"/><circle cx="30" cy="24" r="2.4" fill="#1e293b"/><circle cx="18" cy="30.5" r="2.4" fill="#1e293b"/><circle cx="24" cy="30.5" r="2.4" fill="#1e293b"/><circle cx="30" cy="30.5" r="2.4" fill="#1e293b"/><circle cx="18" cy="37" r="2.4" fill="#1e293b"/><circle cx="24" cy="37" r="2.4" fill="#1e293b"/><circle cx="30" cy="37" r="2.4" fill="#2563eb"/></svg> Firewood &amp; Wood Stove Calculators</a>
+<a class="nl" href="#tools">Calculators</a><a class="nl" href="#guides">Guides</a><a class="nl" href="#faq">FAQ</a><a class="nl" href="#about">About</a></div></nav>
+<main id="main" class="wrap">
+<header class="hero" id="top"><h1>Firewood &amp; Wood Stove Calculators</h1>
+<p>Firewood is sold by the stack and burned by the BTU, and the gap between those two units is where the money goes. A full cord is 128 cubic feet of stacked wood, air gaps included, but the heat inside it ranges from about 15.6 million BTU for eastern white pine to 28.0 for hickory (Penn State Extension's air-dried table), and your stove then keeps only its overall-efficiency share of that. These six free calculators convert stacks, species and stove ratings into the one number that compares fairly with gas, propane and pellets: dollars per million BTU actually delivered to the room. Formulas are shown and your inputs never leave the browser.</p>
+<div class="chips"><span class="chip"><b>6</b> free calculators</span><span class="chip">Extension + EIA figures</span><span class="chip">No sign-up</span><span class="chip">Runs in your browser</span></div>
+<p class="start">Start here: <a href="#t3">is that stack really a cord?</a> — then check <a href="#t5">the cord price that beats gas</a>.</p></header>
+<section id="tools"><h2 class="sec">The calculators</h2>
+<p class="secsub">Defaults are a worked example, not a recommendation. Swap in your cord price, species and stove efficiency.</p>
+<div class="grid"><article class="tool" id="t1"><div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c1 3-2 4-2 7a4 4 0 0 0 8 0c0-2-1-3-2-4 0 2-1 3-2 3 .5-2-.5-4.5-2-6zM5 21h14"/></svg></div><div><h3>1. Firewood Cost per Million BTU</h3><p>What delivered wood heat really costs, after stove losses.</p></div></div>
+<div class="fields"><div class="field"><label for="t1-price">Price per full cord ($)</label><input id="t1-price" type="number" step="any" value="300"></div><div class="field"><label for="t1-mmbtu">Heat per cord (million BTU, species table below)</label><input id="t1-mmbtu" type="number" step="any" value="24"></div><div class="field"><label for="t1-eff">Stove overall efficiency (%)</label><input id="t1-eff" type="number" step="any" value="70"></div></div>
+<div class="result" aria-live="polite"><div class="big-label">Delivered heat cost</div><div class="big" id="t1-big">$17.86 <small>per million BTU delivered</small></div><div class="stats"><div class="stat"><div class="v" id="t1-s1">16.8 MMBtu/cord</div><div class="k">heat delivered per cord</div></div><div class="stat"><div class="v" id="t1-s2">$12.50/MMBtu</div><div class="k">gross cost before stove losses</div></div></div></div>
+<p class="formula">Formula: <code>$/MMBtu delivered = price / (MMBtu per cord x efficiency)</code>. Species heat per air-dried cord (Penn State Extension, ~20% moisture): hickory 28.0, white oak 25.7, sugar maple 24.0, red oak 24.0, white ash 23.6, black cherry 19.9, red maple 18.7; eastern white pine 15.6 (Nebraska/Utah State). Mixed hardwood planning average: 20 (US EIA). Use overall stove efficiency, not brochure combustion efficiency.</p></article><article class="tool" id="t2"><div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div><div><h3>2. Cords Needed per Winter</h3><p>Season heat load in, cords and season cost out.</p></div></div>
+<div class="fields"><div class="field"><label for="t2-load">Season heat needed, delivered (million BTU)</label><input id="t2-load" type="number" step="any" value="60"></div><div class="field"><label for="t2-mmbtu">Heat per cord (million BTU)</label><input id="t2-mmbtu" type="number" step="any" value="24"></div><div class="field"><label for="t2-eff">Stove overall efficiency (%)</label><input id="t2-eff" type="number" step="any" value="70"></div><div class="field"><label for="t2-price">Price per full cord ($)</label><input id="t2-price" type="number" step="any" value="300"></div></div>
+<div class="result" aria-live="polite"><div class="big-label">Wood needed</div><div class="big" id="t2-big">3.57 <small>cords for the season</small></div><div class="stats"><div class="stat"><div class="v" id="t2-s1">$1,071.43</div><div class="k">season wood cost</div></div><div class="stat"><div class="v" id="t2-s2">10.7 face cords</div><div class="k">same wood in 16-inch face cords</div></div></div></div>
+<p class="formula">Formula: <code>cords = season load / (MMBtu per cord x efficiency)</code>. No load figure? Last year's fuel is a proxy: 1 therm of gas in a 90% furnace delivered 0.09 MMBtu, 1 gallon of propane in a 90% furnace about 0.082, 1 gallon of heating oil in an 85% boiler about 0.118 (EIA heat contents). Order a margin above the answer - a cold snap does not negotiate.</p></article><article class="tool" id="t3"><div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V8l8-4 8 4v12M4 20h16M4 14h16"/></svg></div><div><h3>3. Cord Volume &amp; Face Cord Checker</h3><p>Measure the stack before you pay for it.</p></div></div>
+<div class="fields"><div class="field"><label for="t3-len">Stack length (ft)</label><input id="t3-len" type="number" step="any" value="8"></div><div class="field"><label for="t3-hgt">Stack height (ft)</label><input id="t3-hgt" type="number" step="any" value="4"></div><div class="field"><label for="t3-depth">Stack depth (inches)</label><input id="t3-depth" type="number" step="any" value="16"></div><div class="field"><label for="t3-price">Full-cord price for comparison ($)</label><input id="t3-price" type="number" step="any" value="300"></div></div>
+<div class="result" aria-live="polite"><div class="big-label">Stack volume</div><div class="big" id="t3-big">0.33 <small>cords in this stack</small></div><div class="stats"><div class="stat"><div class="v" id="t3-s1">42.7 cu ft</div><div class="k">stacked volume, air gaps included</div></div><div class="stat"><div class="v" id="t3-s2">$100.00</div><div class="k">fair price at the full-cord rate</div></div></div></div>
+<p class="formula">Formula: <code>cords = length x height x depth(ft) / 128</code> (Penn State Extension). A full cord is 4 x 8 x 4 ft = 128 cu ft; the usual 16-inch face cord is 42.7 cu ft, one third of a cord. Face cords sold 12 inches deep hold a quarter cord, 24 inches a half - depth is where the money leaks, so measure it, do not eyeball it.</p></article><article class="tool" id="t4"><div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4v16M16 4v16M4 8h4M4 16h4M16 8h4M16 16h4"/></svg></div><div><h3>4. Species Value Comparison</h3><p>Two loads, priced per unit of heat instead of per stack.</p></div></div>
+<div class="fields"><div class="field"><label for="t4-a-mmbtu">Species A heat (million BTU per cord)</label><input id="t4-a-mmbtu" type="number" step="any" value="24"></div><div class="field"><label for="t4-a-price">Species A price per cord ($)</label><input id="t4-a-price" type="number" step="any" value="300"></div><div class="field"><label for="t4-b-mmbtu">Species B heat (million BTU per cord)</label><input id="t4-b-mmbtu" type="number" step="any" value="15.6"></div><div class="field"><label for="t4-b-price">Species B price per cord ($)</label><input id="t4-b-price" type="number" step="any" value="200"></div></div>
+<div class="result" aria-live="polite"><div class="big-label">Better value</div><div class="big" id="t4-big">Species A is cheaper <small>per million BTU</small></div><div class="stats"><div class="stat"><div class="v" id="t4-s1">A $12.50 vs B $12.82</div><div class="k">gross cost per million BTU</div></div><div class="stat"><div class="v" id="t4-s2">1.54 B cords</div><div class="k">to match the heat in 1 A cord</div></div></div></div>
+<p class="formula">Formula: <code>value = price / MMBtu per cord</code> for each load; the same stove burns both, so efficiency cancels. Defaults are red oak (24.0) against eastern white pine (15.6): the $200 pine load looks $100 cheaper and is actually the dearer heat. Denser wood also means fewer reloads and longer coals, which no price captures.</p></article><article class="tool" id="t5"><div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M6 20h12M12 6L6 8l6-2 6 2M6 8l-2 5a4 4 0 0 0 4 0L6 8zM18 8l-2 5a4 4 0 0 0 4 0l-2-5z"/></svg></div><div><h3>5. Wood vs Gas Break-Even Cord Price</h3><p>The most a cord can cost and still beat the furnace.</p></div></div>
+<div class="fields"><div class="field"><label for="t5-gas">Natural gas price ($ per therm)</label><input id="t5-gas" type="number" step="any" value="1.4"></div><div class="field"><label for="t5-furn">Furnace efficiency (%)</label><input id="t5-furn" type="number" step="any" value="90"></div><div class="field"><label for="t5-mmbtu">Heat per cord (million BTU)</label><input id="t5-mmbtu" type="number" step="any" value="24"></div><div class="field"><label for="t5-eff">Stove overall efficiency (%)</label><input id="t5-eff" type="number" step="any" value="70"></div></div>
+<div class="result" aria-live="polite"><div class="big-label">Break-even cord price</div><div class="big" id="t5-big">$261.33 <small>maximum cord price to beat gas</small></div><div class="stats"><div class="stat"><div class="v" id="t5-s1">$15.56/MMBtu</div><div class="k">gas heat delivered</div></div><div class="stat"><div class="v" id="t5-s2">16.8 MMBtu/cord</div><div class="k">wood heat delivered per cord</div></div></div></div>
+<p class="formula">Formulas: <code>gas $/MMBtu = ($/therm / 0.1) / furnace efficiency</code> (1 therm = 100,000 BTU, EIA); <code>break-even = gas $/MMBtu x MMBtu per cord x stove efficiency</code>. Pipeline gas is hard to beat on fuel price alone; wood usually wins against propane, oil and electric resistance. Your labour, chimney sweeping and stove cost are not in either figure.</p></article><article class="tool" id="t6"><div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="7" r="3"/><circle cx="17" cy="7" r="3"/><circle cx="12" cy="15" r="3"/><path d="M4 21h16"/></svg></div><div><h3>6. Pellet Cost &amp; Bags per Winter</h3><p>Tons, 40-pound bags and delivered cost for pellet heat.</p></div></div>
+<div class="fields"><div class="field"><label for="t6-price">Pellet price ($ per ton)</label><input id="t6-price" type="number" step="any" value="300"></div><div class="field"><label for="t6-btu">Pellet heat (BTU per lb)</label><input id="t6-btu" type="number" step="any" value="8200"></div><div class="field"><label for="t6-eff">Pellet stove efficiency (%)</label><input id="t6-eff" type="number" step="any" value="80"></div><div class="field"><label for="t6-load">Season heat needed, delivered (million BTU)</label><input id="t6-load" type="number" step="any" value="60"></div></div>
+<div class="result" aria-live="polite"><div class="big-label">Pellet heat cost</div><div class="big" id="t6-big">$22.87 <small>per million BTU delivered</small></div><div class="stats"><div class="stat"><div class="v" id="t6-s1">4.57 tons</div><div class="k">pellets for the season</div></div><div class="stat"><div class="v" id="t6-s2">229 bags</div><div class="k">40-lb bags for the season</div></div></div></div>
+<p class="formula">Formulas: <code>MMBtu/ton = BTU/lb x 2,000 / 1,000,000</code>; <code>$/MMBtu = price / (MMBtu/ton x efficiency)</code>; bags = tons x 50. Planning figures: 8,200 BTU/lb and 80% efficiency (Penn State Extension); PFI Premium pellets guarantee at least 7,800 BTU/lb. Store bags dry - a wet bag is compost, not fuel.</p></article></div></section>
+<section id="guides"><h2 class="sec">Guides</h2><p class="secsub">Three short guides with the arithmetic worked through, so every calculator can be checked by hand.</p>
+<article class="guide"><h3>Guide 1 — A cord is a volume, species is the heat</h3>
+<p>A cord measures space, not energy: 4 feet high, 8 feet long, 4 feet deep, 128 cubic feet with the air gaps counted in. Penn State Extension's formula for any stack is height x width x length in feet, divided by 128. The heat in that space is set by how much solid, dense wood fills it, which is why species tables exist. Air-dried at about 20% moisture, the Penn State table runs from red maple at 18.7 million BTU per cord through red oak at 24.0 and white oak at 25.7 to hickory at 28.0; the Nebraska/Utah State table puts eastern white pine at 15.6. The US EIA's 20 million BTU per cord is the mixed-species average for planning, and EIA itself warns that species alone can double the value. Tables from different extension services differ by 5-15% on the same species - methodology and the trees tested - so treat any single figure as the middle of a band, not a guarantee.</p>
+<p class="worked"><b>Worked example:</b> the stack in the driveway is 8 ft long, 4 ft high and one 16-inch log deep: 8 x 4 x 1.33 = <b>42.7 cu ft</b>, which is <b>0.33 cords</b> - a face cord. At a $300 full-cord rate its fair price is <b>$100</b>. If it is red oak, it holds about 8 million BTU gross, and a 70% stove delivers about <b>5.6 million BTU</b> of it to the house.</p>
+<p>Measure depth first when buying. A face cord cut 12 inches deep is a quarter cord; the same face at 24 inches is a half. Sellers who quote only the face are quoting the smaller number.</p></article>
+<article class="guide"><h3>Guide 2 — Delivered heat is the only fair comparison</h3>
+<p>Every heating fuel is sold in a different unit - cords, therms, gallons, kilowatt-hours, tons of pellets - so honest comparison needs two conversions: heat content per unit, then the appliance efficiency that decides how much of that heat reaches the rooms. The EIA heat contents are 100,000 BTU per therm of gas, 91,452 per gallon of propane, 138,500 per gallon of heating oil and 3,412 per kWh. Divide price by heat content for cost per million BTU bought; divide again by efficiency for cost per million BTU delivered. For wood, use overall stove efficiency - the EPA warns that brochure combustion efficiency reads 10 to 20 points higher - and Penn State Extension's planning figures (60% for a wood stove, 80% for pellets) bracket what certified stoves report.</p>
+<p class="worked"><b>Worked example:</b> red oak at $300 a cord, 24 million BTU, in a 70% stove: 300 / (24 x 0.70) = <b>$17.86 per million BTU delivered</b>. Gas at $1.40 a therm in a 90% furnace: (1.40 / 0.1) / 0.90 = <b>$15.56</b>, so gas wins and the break-even cord price is 15.56 x 24 x 0.70 = <b>$261.33</b>. Propane at $2.80 a gallon in a 90% furnace is about <b>$34.02</b> per million BTU delivered - against propane, the same $300 cord wins by nearly half.</p>
+<p>None of this prices your labour, the chainsaw, chimney sweeping or the stove itself. Fuel-only arithmetic favours wood most where the alternative is delivered fuel, and least where cheap pipeline gas already reaches the house.</p></article>
+<article class="guide"><h3>Guide 3 — Dry wood, right-sized season, honest pellets</h3>
+<p>Every species figure on this page assumes seasoned wood at about 20% moisture. Fresh-cut red oak can hold 60-80% moisture (Penn State Extension), and the stove spends its first energy boiling that water off instead of heating the house, while the smoke lays creosote in the flue. The EPA's rule is wood under 20% on a moisture meter, split to 6 inches or smaller, seasoned at least 6 months for softwood and 12 for hardwood, stacked off the ground with only the top covered. Season planning is then simple division: season load in delivered million BTU, divided by delivered million BTU per cord. Pellets follow the same shape with different constants - about 8,200 BTU per pound and 80% stove efficiency in Penn State's planning table, with PFI Premium guaranteeing at least 7,800 BTU per pound.</p>
+<p class="worked"><b>Worked example:</b> a 60 million BTU delivered season on red oak in a 70% stove needs 60 / 16.8 = <b>3.57 cords</b>, costing <b>$1,071.43</b> at $300 a cord. The same season on pellets at $300 a ton needs 60 / (16.4 x 0.80) = <b>4.57 tons</b>, about <b>229 forty-pound bags</b>, at <b>$22.87 per million BTU delivered</b> - dearer heat, far less handling.</p>
+<p>Buy the season's wood a year ahead when you can. The cheapest cord is usually the green one bought in spring and dried in your own stack, and it is also the one whose moisture you actually know.</p></article>
+<div class="warn"><b>Safety and scope:</b> these are planning estimates from published extension and EIA figures, not chimney, installation or fire-safety advice. Stove clearances, flue condition, carbon-monoxide alarms, local burn rules and the manufacturer's instructions all outrank a web calculator. Burn only dry, untreated wood; never burn treated, painted or toxic wood. Have the chimney inspected and swept on the schedule your sweep recommends.</div>
+</section>
+<section id="faq"><h2 class="sec">Frequently asked questions</h2><p class="secsub">Short answers, arithmetic included.</p><details><summary>How much heat is in a cord of firewood?</summary><div class="ans">It depends on the species, because a cord is a volume - 128 cubic feet stacked, air gaps included - not a weight. Air-dried at about 20% moisture, Penn State Extension's table puts a cord of red oak at 24 million BTU, white oak at 25.7, hickory at 28.0, red maple at 18.7, and the Nebraska/Utah State table puts eastern white pine at 15.6. The US EIA uses 20 million BTU per cord as a mixed-species planning average. What reaches your rooms is that figure times your stove's overall efficiency: red oak in a 70% stove delivers about 16.8 million BTU per cord.</div></details><details><summary>What is a face cord, and how much wood is in it?</summary><div class="ans">A face cord (also called a rick) is a stack 8 feet long and 4 feet high but only one log-length deep - usually 16 inches. That is 42.7 cubic feet, exactly one third of a full 128-cubic-foot cord. Penn State Extension notes face cords can run 12 to 32 inches deep, holding a quarter to a half of a cord, which is why the honest question when buying is always the stack dimensions. Tool 3 converts any stack to cords and to a fair price against a full-cord quote: at $300 a cord, a 16-inch face cord is worth $100.</div></details><details><summary>How many cords do I need for a winter?</summary><div class="ans">Divide the heat your house actually needs over the season, in million BTU delivered, by what one cord delivers in your stove. A house needing 60 million BTU of delivered heat, burning red oak (24 million BTU per cord) in a 70% stove, needs 60 / (24 x 0.70) = 3.57 cords - call it 3.6, or about 10.7 face cords. If you know last year's gas use instead, each therm burned in a 90% furnace delivered 0.09 million BTU, so 670 therms is roughly that same 60 million BTU season. Tool 2 runs the arithmetic and prices it.</div></details><details><summary>Is firewood cheaper than natural gas?</summary><div class="ans">Only below a break-even cord price, and with cheap pipeline gas the bar is low. Gas at $1.40 a therm through a 90% furnace delivers heat at $15.56 per million BTU. Red oak in a 70% stove matches that only if the cord costs $261 or less; at $300 a cord the wood heat costs $17.86 per million BTU, so gas wins on fuel alone. Against propane at $2.80 a gallon (about $34 per million BTU delivered) or electric resistance heat, the same $300 cord wins easily. Tool 5 finds your break-even price.</div></details><details><summary>Which firewood species is the best value?</summary><div class="ans">The one with the lowest price per million BTU, not the lowest price per cord. Red oak at $300 a cord and 24 million BTU costs $12.50 per million BTU; white pine at $200 a cord and 15.6 million BTU costs $12.82 - the cheaper-looking load is the more expensive heat, and you also handle 1.54 pine cords for every oak cord's heat. Dense hardwoods (hickory 28.0, white oak 25.7, sugar maple 24.0 million BTU per cord in the Penn State table) usually win unless softwood is priced far below them. Tool 4 compares any two loads.</div></details><details><summary>What stove efficiency should I use in these calculators?</summary><div class="ans">Use overall efficiency - the share of the wood's heat delivered to the room - not the combustion efficiency in brochures, which the US EPA warns can read 10 to 20 points higher. Penn State Extension's planning table uses 60% for firewood; modern EPA-certified stoves report overall efficiencies mostly in the 65-80% range in EPA's database, while an open fireplace manages only 10-20%. These tools default to 70%. If your stove's EPA listing shows an overall figure, use that instead.</div></details><details><summary>How dry does firewood need to be?</summary><div class="ans">About 20% moisture or less, which is the basis of every species figure on this page. The EPA's guidance is to burn wood under 20% on a moisture meter, split to 6 inches or smaller and seasoned at least 6 months for softwood and 12 for hardwood. Fresh-cut red oak can start at 60-80% moisture (Penn State Extension); that water is boiled off with heat you paid for, and wet wood also makes the smoke and creosote that foul chimneys. Green wood is not a bargain at any cord price until it has dried.</div></details><details><summary>Are wood pellets cheaper than cordwood?</summary><div class="ans">Usually not per unit of heat, but they are far less work. Pellets at about 8,200 BTU per pound (Penn State Extension's planning figure; PFI Premium guarantees at least 7,800) hold 16.4 million BTU per ton, and an 80% pellet stove delivers about 13.1 of it. At $300 a ton that is $22.87 per million BTU delivered, against $17.86 for a $300 cord of red oak in a 70% stove. A 60 million BTU season takes about 4.57 tons - roughly 229 forty-pound bags. Tool 6 prices your ton and bag count.</div></details></section>
+<section id="more"><h2 class="sec">More free calculators</h2><p class="secsub">Neighbouring collections from the same library.</p>
+<div class="links">
+<a href="https://activemuse5.github.io/gas-heating-bill-calculators/">Gas &amp; Heating Bill</a>
+<a href="https://activemuse5.github.io/hvac-ac-calculators/">HVAC &amp; AC</a>
+<a href="https://activemuse5.github.io/heat-pump-calculators/">Heat Pump</a>
+<a href="https://activemuse5.github.io/insulation-heat-loss-calculators/">Insulation &amp; Heat Loss</a>
+<a href="https://activemuse5.github.io/electricity-energy-calculators/">Electricity &amp; Energy</a>
+<a href="https://activemuse5.github.io/generator-calculators/">Generator Sizing</a>
+<a href="https://activemuse5.github.io/">All calculators</a>
+</div></section>
+<section id="about"><h2 class="sec">About, privacy and terms</h2>
+<div class="trust">
+<div class="box"><h3>About</h3><p>Firewood &amp; Wood Stove Calculators is a free single page maintained by Janmesh Kumar, an individual in India - there is no company behind it. Each tool names the published figures it follows (Penn State Extension species and planning tables, US EIA heat contents, EPA overall-efficiency guidance) and shows its formula, so the result can be checked rather than trusted. Outputs are planning estimates for comparing fuel loads, not installation or fire-safety advice.</p>
+<p>Questions or corrections: <a href="mailto:janmeshverma6@gmail.com">janmeshverma6@gmail.com</a></p></div>
+<div class="box"><h3>Privacy</h3><p>The numbers you type stay on your device; no calculator input is sent anywhere or stored. Visits are counted in aggregate with Google Analytics, and Google AdSense may serve advertising; both scripts load lazily, after a scroll, tap or click, or a few seconds in. There are no accounts, and no personal data is sold.</p></div>
+<div class="box"><h3>Terms</h3><p>Estimates here support purchase planning only. The species and moisture of the actual load, your stove's listed overall efficiency, chimney condition, local burn rules and professional advice all outrank a web calculator. We accept no liability for decisions taken from an estimate.</p></div>
+<div class="box"><h3>Contact</h3><p>Found a formula you think is wrong, or a species figure that disagrees with a source? Write to <a href="mailto:janmeshverma6@gmail.com">janmeshverma6@gmail.com</a> with the calculator name and your inputs so the number can be reproduced.</p></div>
+<div class="box"><h3>Affiliate disclosure</h3><p>This page currently carries no affiliate links and earns nothing from any stove, pellet or firewood brand mentioned. If that ever changes, links will be disclosed here and beside the link, and no commercial arrangement will alter a formula, a default or a result.</p></div>
+</div></section>
+</main>
+<footer><div class="wrap"><p><strong>Firewood &amp; Wood Stove Calculators</strong> — free planning estimates, methods named, formulas on show.</p>
+<p>Maintained by Janmesh Kumar · <a href="mailto:janmeshverma6@gmail.com">janmeshverma6@gmail.com</a> · <a href="https://activemuse5.github.io/">All calculator collections</a></p></div></footer>
+<script>
+function n(id){var v=parseFloat(document.getElementById(id).value);return isNaN(v)?0:v;}
+function set(id,t){document.getElementById(id).textContent=t;}
+function fmt(x,d){return x.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
+function calc(){
+ var d1=n('t1-mmbtu')*n('t1-eff')/100;
+ document.getElementById('t1-big').innerHTML=(d1>0?'$'+fmt(n('t1-price')/d1,2):'—')+' <small>per million BTU delivered</small>';
+ set('t1-s1',fmt(d1,1)+' MMBtu/cord');
+ set('t1-s2',n('t1-mmbtu')>0?'$'+fmt(n('t1-price')/n('t1-mmbtu'),2)+'/MMBtu':'Enter heat per cord');
+ var d2=n('t2-mmbtu')*n('t2-eff')/100, cords2=d2>0?n('t2-load')/d2:0;
+ document.getElementById('t2-big').innerHTML=(d2>0?fmt(cords2,2):'—')+' <small>cords for the season</small>';
+ set('t2-s1','$'+fmt(cords2*n('t2-price'),2));
+ set('t2-s2',fmt(cords2*3,1)+' face cords');
+ var vol3=n('t3-len')*n('t3-hgt')*n('t3-depth')/12, cords3=vol3/128;
+ document.getElementById('t3-big').innerHTML=fmt(cords3,2)+' <small>cords in this stack</small>';
+ set('t3-s1',fmt(vol3,1)+' cu ft');
+ set('t3-s2','$'+fmt(cords3*n('t3-price'),2));
+ var va=n('t4-a-mmbtu')>0?n('t4-a-price')/n('t4-a-mmbtu'):0, vb=n('t4-b-mmbtu')>0?n('t4-b-price')/n('t4-b-mmbtu'):0;
+ document.getElementById('t4-big').innerHTML=(va>0&&vb>0?(va<=vb?'Species A is cheaper':'Species B is cheaper'):'—')+' <small>per million BTU</small>';
+ set('t4-s1','A $'+fmt(va,2)+' vs B $'+fmt(vb,2));
+ set('t4-s2',n('t4-b-mmbtu')>0?fmt(n('t4-a-mmbtu')/n('t4-b-mmbtu'),2)+' B cords':'Enter species B heat');
+ var gas5=n('t5-furn')>0?(n('t5-gas')/0.1)/(n('t5-furn')/100):0, d5=n('t5-mmbtu')*n('t5-eff')/100;
+ document.getElementById('t5-big').innerHTML=(gas5>0?'$'+fmt(gas5*d5,2):'—')+' <small>maximum cord price to beat gas</small>';
+ set('t5-s1','$'+fmt(gas5,2)+'/MMBtu');
+ set('t5-s2',fmt(d5,1)+' MMBtu/cord');
+ var mmbtu6=n('t6-btu')*2000/1000000, d6=mmbtu6*n('t6-eff')/100, tons6=d6>0?n('t6-load')/d6:0;
+ document.getElementById('t6-big').innerHTML=(d6>0?'$'+fmt(n('t6-price')/d6,2):'—')+' <small>per million BTU delivered</small>';
+ set('t6-s1',fmt(tons6,2)+' tons');
+ set('t6-s2',fmt(Math.max(0,Math.ceil(tons6*50-0.005)),0)+' bags');
+}
+document.querySelectorAll('input').forEach(function(el){el.addEventListener('input',calc);});
+calc();
+</script></body></html>
